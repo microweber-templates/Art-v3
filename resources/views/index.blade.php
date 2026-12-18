@@ -12,7 +12,7 @@
     <header class="site-header">
         <div class="wrap">
             <a class="wordmark" href="#top">ART</a>
-            <nav class="nav" aria-label="Primary">
+            <nav class="nav" id="primary-nav" aria-label="Primary">
                 <a href="#top">Home</a>
                 <a href="#exhibitions">Exhibitions</a>
                 <a href="#artists">Artists</a>
@@ -20,7 +20,9 @@
                 <a href="#gallery">Gallery</a>
                 <a href="#contacts">Contacts</a>
             </nav>
-            <div class="dots" aria-hidden="true"><span></span><span></span><span></span></div>
+            <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
         </div>
     </header>
 
@@ -39,17 +41,23 @@
         <section class="facts" id="exhibitions">
             <div class="wrap fact-row">
                 <article class="fact">
-                    <div class="icon" aria-hidden="true">⌂</div>
+                    <div class="icon" aria-hidden="true">
+                        <svg viewBox="0 0 64 64" width="50" height="50"><circle cx="32" cy="36" r="16" fill="none" stroke="currentColor" stroke-width="3"/><path d="M32 36V26M32 36l8 5" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><path d="M18 18l6 6M46 18l-6 6M22 14h6M36 14h6" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><path d="M24 54h6M34 54h6" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>
+                    </div>
                     <h2>Museum Hours</h2>
                     <p>9:30–6:00, Monday Until 8:00</p>
                 </article>
                 <article class="fact">
-                    <div class="icon" aria-hidden="true">⌖</div>
+                    <div class="icon" aria-hidden="true">
+                        <svg viewBox="0 0 64 64" width="50" height="50"><circle cx="32" cy="36" r="16" fill="none" stroke="currentColor" stroke-width="3"/><path d="M32 36V26M32 36l8 5" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><path d="M18 18l6 6M46 18l-6 6M22 14h6M36 14h6" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><path d="M24 54h6M34 54h6" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>
+                    </div>
                     <h2>Museum Location</h2>
                     <p>6100 Hackett Plain Suite 705, London</p>
                 </article>
                 <article class="fact">
-                    <div class="icon" aria-hidden="true">☎</div>
+                    <div class="icon" aria-hidden="true">
+                        <svg viewBox="0 0 64 64" width="50" height="50"><circle cx="32" cy="36" r="16" fill="none" stroke="currentColor" stroke-width="3"/><path d="M32 36V26M32 36l8 5" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><path d="M18 18l6 6M46 18l-6 6M22 14h6M36 14h6" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><path d="M24 54h6M34 54h6" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>
+                    </div>
                     <h2>For Information</h2>
                     <p>+1 234 567 890</p>
                 </article>
@@ -65,7 +73,7 @@
                     <h2>Special Guess This Week</h2>
                     <img src="{{ template_asset('img/gallery/guest.jpg') }}" alt="">
                     <div class="person">
-                        <img src="{{ template_asset('img/gallery/jana.jpg') }}" alt="">
+                        <img src="{{ template_asset('img/gallery/eleanor.jpg') }}" alt="">
                         <div>
                             <strong>Eleanor Paul</strong>
                             <p>From the moment you begin to take your love of astronomy seriously, the thing that is on your mind is what kind of telescope will you get.</p>
@@ -186,9 +194,9 @@
                 <p>Monday - Sunday 9am - 5pm</p>
             </div>
             <div>
-                <h3>Exhibitions</h3>
                 <ul>
-                    <li><a href="#exhibitions">Artists</a></li>
+                    <li><a href="#exhibitions">Exhibitions</a></li>
+                    <li><a href="#artists">Artists</a></li>
                     <li><a href="#gallery">Gallery</a></li>
                 </ul>
             </div>
@@ -196,7 +204,13 @@
                 <h3>Phone</h3>
                 <p>123-456-7890</p>
                 <h3>Email</h3>
-                <p>mail@yourcompany.com</p>
+                <p><a href="mailto:mail@yourcompany.com">mail@yourcompany.com</a></p>
+                <h3>Social</h3>
+                <p class="social">
+                    <a href="https://facebook.com/" aria-label="Facebook"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path fill="currentColor" d="M14 9h3V6h-3c-2.2 0-4 1.8-4 4v2H8v3h2v7h3v-7h2.6l.4-3H13v-2c0-.6.4-1 1-1z"/></svg></a>
+                    <a href="https://twitter.com/" aria-label="Twitter"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path fill="currentColor" d="M20 7.4c-.6.3-1.2.4-1.9.5.7-.4 1.2-1 1.4-1.8-.6.4-1.3.7-2.1.8A3.2 3.2 0 0 0 12 9.3c0 .3 0 .5.1.8-2.7-.1-5.1-1.4-6.7-3.4-.3.5-.4 1-.4 1.6 0 1.1.6 2.1 1.4 2.7-.5 0-1-.2-1.5-.4 0 1.6 1.1 2.9 2.6 3.2-.3.1-.6.1-.9.1-.2 0-.4 0-.6-.1.4 1.3 1.6 2.2 3 2.3A6.5 6.5 0 0 1 4 17.6 9.1 9.1 0 0 0 9 19c6 0 9.3-5 9.3-9.3v-.4c.6-.5 1.2-1.1 1.7-1.8z"/></svg></a>
+                    <a href="https://linkedin.com/" aria-label="LinkedIn"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path fill="currentColor" d="M6.5 9H4V20h2.5V9zM5.2 4C4.4 4 3.8 4.6 3.8 5.4s.6 1.4 1.4 1.4 1.5-.6 1.5-1.4S6 4 5.2 4zM20 20h-2.5v-5.6c0-1.6-.6-2.6-2-2.6-1 0-1.6.7-1.9 1.4-.1.2-.1.6-.1.9V20H11V9h2.4v1.5c.4-.7 1.3-1.7 3.2-1.7 2.3 0 4 1.5 4 4.8V20z"/></svg></a>
+                </p>
             </div>
             <div>
                 <h3>California</h3>
@@ -207,5 +221,17 @@
         </div>
         <div class="wrap legal">© All Rights Reserved.</div>
     </footer>
+    <script>
+        (function () {
+            var button = document.querySelector('.nav-toggle');
+            var nav = document.getElementById('primary-nav');
+            if (!button || !nav) return;
+            button.addEventListener('click', function () {
+                var open = button.getAttribute('aria-expanded') === 'true';
+                button.setAttribute('aria-expanded', open ? 'false' : 'true');
+                nav.classList.toggle('is-open', !open);
+            });
+        }());
+    </script>
 </body>
 </html>

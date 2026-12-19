@@ -192,7 +192,10 @@ img { max-width: 100%; display: block; }
     margin-top: 28px;
 }
 
-.fact-social a { color: #9e0000; width: 24px; height: 22px; }
+.fact-social a { display: inline-flex; color: #9e0000; width: 24px; height: 24px; }
+
+.fact-social svg,
+.social svg { display: block; width: 24px; height: 24px; }
 
 .guest { background: #9e0000; padding: 102px 0; color: #fff; }
 
@@ -302,19 +305,43 @@ img { max-width: 100%; display: block; }
 
 .artists-sec h2 {
     margin: 0 0 36px;
-    color: #000;
-    font-size: 44px;
+    color: rgb(24, 30, 78);
+    font-size: 42px;
     font-weight: 400;
-    line-height: 66px;
+    line-height: 63px;
 }
 
 .artists { display: flex; justify-content: center; gap: 40px; align-items: flex-start; }
 
-.artist { flex: 0 0 237px; width: 237px; text-align: left; background: transparent; }
+.artist {
+    box-sizing: border-box;
+    flex: 0 0 261px;
+    width: 261px;
+    padding: 10px;
+    border: 2px solid rgb(24, 30, 78);
+    text-align: left;
+    background: transparent;
+}
 
-.artist img { width: 237px; height: 350px; object-fit: cover; object-position: center top; }
+.artist img { width: 100%; height: 350px; object-fit: cover; object-position: center top; }
 
-.artist h3 { margin: 14px 0 8px; color: #000; font-size: 18px; font-weight: 400; }
+.artist h3 { margin: 14px 0 8px; color: rgb(158, 0, 0); font-size: 16px; font-weight: 400; line-height: 24px; }
+
+.explore {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 134px;
+    height: 54px;
+    margin: 28px auto 0;
+    padding: 13px 15px;
+    border: 2px solid rgb(158, 0, 0);
+    border-radius: 1px;
+    background: rgb(158, 0, 0);
+    color: rgb(255, 255, 255);
+    font-size: 16px;
+    font-weight: 400;
+}
 
 .artist p { margin: 0; color: #000; font-size: 16px; }
 
@@ -419,11 +446,15 @@ a.text-link {
 
 .social { display: flex; gap: 12px; }
 
-.social a { color: #9e0000; }
+.social a { display: inline-flex; color: #9e0000; }
 
-.foot-grid { display: flex; gap: 28px; align-items: flex-start; }
+.foot-grid { display: flex; gap: 24px; align-items: flex-start; }
 
-.foot-grid > div { flex: 1; }
+.foot-hours { width: 450px; }
+
+.foot-mid { width: 356px; }
+
+.foot-grid > .addr { width: 261px; }
 
 .site-footer h2 { margin: 0 0 12px; letter-spacing: 0; color: #fff; font-size: 20px; font-weight: 400; }
 
@@ -435,6 +466,15 @@ a.text-link {
 .site-footer a.mail { color: #9e0000; font-size: 16px; font-weight: 400; }
 
 .site-footer ul { list-style: none; margin: 28px 0 0; padding: 0; }
+
+.site-footer ul a {
+    display: block;
+    padding: 8px 16px 8px 0;
+    color: rgb(158, 0, 0);
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+}
 
 .site-footer .addr p { width: 261px; max-width: 100%; }
 
@@ -529,10 +569,13 @@ a.text-link {
 
     .post img { height: 263px; }
 
-    .artist,
-    .artist img { width: 265px; }
+    .artist { width: 289px; flex-basis: 289px; }
 
-    .artist img { height: 350px; }
+    .artist img { width: 100%; height: 350px; }
+
+    .foot-hours,
+    .foot-mid,
+    .foot-grid > .addr { width: 351px; }
 
     .band { min-height: 0; padding: 48px 0; }
 

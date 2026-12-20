@@ -13,6 +13,7 @@
         <div class="wrap">
             <a class="wordmark" href="#top">ART</a>
             <nav class="nav" id="primary-nav" aria-label="Primary">
+                <button class="nav-close" type="button" aria-label="Close menu">×</button>
                 <a href="#top">Home</a>
                 <a href="#exhibitions">Exhibitions</a>
                 <a href="#artists">Artists</a>
@@ -235,11 +236,21 @@
             var nav = document.getElementById('primary-nav');
             var overlay = document.getElementById('nav-overlay');
             if (!button || !nav) return;
+            function setOpen(open) {
+                button.setAttribute('aria-expanded', open ? 'true' : 'false');
+                button.setAttribute('aria-label', open ? 'Close menu' : 'Menu');
+                nav.classList.toggle('is-open', open);
+                if (overlay) overlay.classList.toggle('is-on', open);
+            }
             button.addEventListener('click', function () {
-                var open = button.getAttribute('aria-expanded') === 'true';
-                button.setAttribute('aria-expanded', open ? 'false' : 'true');
-                nav.classList.toggle('is-open', !open);
-                if (overlay) overlay.classList.toggle('is-on', !open);
+                setOpen(button.getAttribute('aria-expanded') !== 'true');
+            });
+            nav.addEventListener('click', function (event) {
+                if (event.target.closest('a') || event.target.closest('.nav-close')) setOpen(false);
+            });
+            if (overlay) overlay.addEventListener('click', function () { setOpen(false); });
+            document.addEventListener('keydown', function (event) {
+                if (event.key === 'Escape') setOpen(false);
             });
         }());
     </script>

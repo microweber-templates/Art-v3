@@ -89,6 +89,29 @@ img { max-width: 100%; display: block; }
 
 .nav-overlay { display: none; }
 
+.nav-close {
+    display: none;
+    position: absolute;
+    top: 4px;
+    right: 6px;
+    z-index: 2;
+    width: 36px;
+    height: 36px;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: #fff;
+    font-size: 32px;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.nav.is-open .nav-close {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
 .hero {
     min-height: 900px;
     background: #1a120e center / cover no-repeat;

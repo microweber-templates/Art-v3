@@ -76,10 +76,10 @@
         <section class="guest">
             <div class="wrap">
                 <article class="guest-card">
-                    <h2>Special Guess This Week</h2>
-                    <img class="guest-photo" src="{{ template_asset('img/gallery/guest.jpg') }}" alt="">
+                    <h2>Special Guest This Week</h2>
+                    <img class="guest-photo" src="{{ template_asset('img/gallery/guest.jpg') }}" alt="Featured guest artwork">
                     <div class="person">
-                        <img src="{{ template_asset('img/gallery/eleanor.jpg') }}" alt="">
+                        <img src="{{ template_asset('img/gallery/eleanor.jpg') }}" alt="Eleanor Paul">
                         <div>
                             <strong>Eleanor Paul</strong>
                             <p>From the moment you begin to take your love of astronomy seriously, the thing that is on your mind is what kind of telescope will you get.</p>
@@ -94,22 +94,22 @@
                 <h2>Thoughts &amp; Experiments</h2>
                 <div class="posts">
                     <article class="post">
-                        <img src="{{ template_asset('img/gallery/post-gallery.jpg') }}" alt="">
+                        <img src="{{ template_asset('img/gallery/post-gallery.jpg') }}" alt="Gallery interior">
                         <time>04/01/2022 12:03 pm</time>
                         <h3>Beauty in Colors: The Spark of Life</h3>
-                        <p>It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout.</p>
+                        <p>A closer look at how our resident painters use colour and light to bring their canvases to life.</p>
                     </article>
                     <article class="post">
-                        <img src="{{ template_asset('img/gallery/post-forest.jpg') }}" alt="">
+                        <img src="{{ template_asset('img/gallery/post-forest.jpg') }}" alt="Landscape painting">
                         <time>04/01/2022 12:02 pm</time>
                         <h3>Pre-Raphaelites at the National Gallery</h3>
-                        <p>There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form.</p>
+                        <p>Revisiting the bold colour and intricate detail that defined one of the most influential art movements.</p>
                     </article>
                     <article class="post">
-                        <img src="{{ template_asset('img/gallery/post-hands.jpg') }}" alt="">
+                        <img src="{{ template_asset('img/gallery/post-hands.jpg') }}" alt="Sculptor at work">
                         <time>04/01/2022 12:00 pm</time>
                         <h3>Modern Exhibition: Part One</h3>
-                        <p>It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout.</p>
+                        <p>The first chapter of our new contemporary show, featuring emerging voices from across the studio.</p>
                     </article>
                 </div>
                 <nav class="pager" aria-label="Thoughts pages">
@@ -124,19 +124,19 @@
                 <h2>Our Artists &amp; Special Guests</h2>
                 <div class="artists">
                     <article class="artist">
-                        <img src="{{ template_asset('img/gallery/jana.jpg') }}" alt="">
+                        <img src="{{ template_asset('img/gallery/jana.jpg') }}" alt="Jana Darker">
                         <h3>Jana Darker and his abstract art</h3>
-                        <p>There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form.</p>
+                        <p>Layered textures and restless colour define a body of work that refuses to sit still.</p>
                     </article>
                     <article class="artist">
-                        <img src="{{ template_asset('img/gallery/linda.jpg') }}" alt="">
+                        <img src="{{ template_asset('img/gallery/linda.jpg') }}" alt="Linda Grover">
                         <h3>Linda Grover on the stage</h3>
-                        <p>It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout.</p>
+                        <p>Performance and portraiture meet in work that turns the gallery into a living theatre.</p>
                     </article>
                     <article class="artist">
-                        <img src="{{ template_asset('img/gallery/pedro.jpg') }}" alt="">
+                        <img src="{{ template_asset('img/gallery/pedro.jpg') }}" alt="Pedro Giovanni">
                         <h3>Pedro Giovanni shows his sculptures</h3>
-                        <p>There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form.</p>
+                        <p>Carved stone and cast bronze explore the quiet weight of the human form.</p>
                     </article>
                 </div>
                 <a class="explore" href="#artists">Explore more</a>
@@ -152,36 +152,36 @@
 
         <section class="room" style="background-image:url('{{ template_asset('img/gallery/room-red.jpg') }}')">
             <div class="caption">
-                <p>Lorem Ipsum has been the industry's standard dummy text</p>
-                <span>Author, 13.4.1345</span><br>
+                <p>Art washes away from the soul the dust of everyday life.</p>
+                <span>Pablo Picasso</span><br>
                 <a href="#contacts">Learn more</a>
             </div>
         </section>
         <section class="room" style="background-image:url('{{ template_asset('img/gallery/room-bronze.jpg') }}')">
             <div class="caption">
-                <p>Lorem Ipsum has been the industry's standard dummy text</p>
-                <span>Author, 13.4.1345</span><br>
+                <p>Every artist dips his brush in his own soul.</p>
+                <span>Henry Ward Beecher</span><br>
                 <a href="#contacts">Learn more</a>
             </div>
         </section>
         <section class="room" style="background-image:url('{{ template_asset('img/gallery/room-viewer.jpg') }}')">
             <div class="caption">
-                <p>Lorem Ipsum has been the industry's standard dummy text</p>
-                <span>Author, 13.4.1345</span><br>
+                <p>We don't make mistakes, just happy little accidents.</p>
+                <span>Bob Ross</span><br>
                 <a href="#contacts">Learn more</a>
             </div>
         </section>
         <section class="room" style="background-image:url('{{ template_asset('img/gallery/room-salon.jpg') }}')">
             <div class="caption">
-                <p>Lorem Ipsum has been the industry's standard dummy text</p>
-                <span>Author, 13.4.1345</span><br>
+                <p>Creativity takes courage.</p>
+                <span>Henri Matisse</span><br>
                 <a href="#contacts">Learn more</a>
             </div>
         </section>
         <section class="room" style="background-image:url('{{ template_asset('img/gallery/room-crimson.jpg') }}')">
             <div class="caption">
-                <p>Lorem Ipsum has been the industry's standard dummy text</p>
-                <span>Author, 13.4.1345</span><br>
+                <p>Color is a power which directly influences the soul.</p>
+                <span>Wassily Kandinsky</span><br>
                 <a href="#contacts">Learn more</a>
             </div>
         </section>
@@ -189,9 +189,9 @@
         <section class="about" id="contacts">
             <div class="wrap">
                 <h2>About us</h2>
-                <p class="kicker">Stu unger rise and fall of a Artist genius</p>
-                <img class="about-photo" src="{{ template_asset('img/gallery/about.jpg') }}" alt="">
-                <p class="copy">Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged.</p>
+                <p class="kicker">The rise of a modern gallery and the artists who shaped it</p>
+                <img class="about-photo" src="{{ template_asset('img/gallery/about.jpg') }}" alt="Inside the gallery">
+                <p class="copy">We are an independent gallery devoted to painting, sculpture and the people who make it. For more than a decade we have brought together established names and emerging talent, hosting exhibitions, talks and workshops that invite everyone to look a little closer. Our doors are open to anyone curious about art and the stories behind it.</p>
                 <a class="text-link" href="#top">Learn more</a>
             </div>
         </section>

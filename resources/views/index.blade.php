@@ -82,7 +82,7 @@
                         <img src="{{ template_asset('img/gallery/eleanor.jpg') }}" alt="Eleanor Paul">
                         <div>
                             <strong>Eleanor Paul</strong>
-                            <p>From the moment you begin to take your love of astronomy seriously, the thing that is on your mind is what kind of telescope will you get.</p>
+                            <p>Eleanor's bold, layered canvases explore memory and place. This week she joins us to talk about the ideas and process behind her latest series.</p>
                         </div>
                     </div>
                 </article>
